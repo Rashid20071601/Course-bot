@@ -1,0 +1,9 @@
+aiogram==3.13.1
+gspread==6.1.2
+environs==11.0.0
+google-auth==2.29.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+aiosmtplib==3.0.2
+aiofiles==24.1.0
+aiosqlite==0.20.0
